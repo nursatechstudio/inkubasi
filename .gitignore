@@ -1,0 +1,4 @@
+# Do not add personal data; reports & sources only.
+*.log
+*.tmp
+.DS_Store

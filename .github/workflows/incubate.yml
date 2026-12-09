@@ -1,0 +1,41 @@
+name: incubate
+
+on:
+  push:
+    branches: [main]
+    # only engine code changes; the report commit does not trigger a run (avoid cascade)
+    paths: ['bin/**', '.github/**']
+  schedule:
+    # 00:00 UTC = 07:00 WIB, once a day.
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: incubate, cancel-in-progress: false }
+
+jobs:
+  scan:
+    # Public repo: GitHub-hosted runner only. ubuntu-24.04 pinned, not ubuntu-latest.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Run incubator
+        run: node bin/incubate.mjs --out reports/LATEST.md
+
+      - name: Commit report
+        # actions/checkout already configured HTTPS auth with the runner token for this job;
+        # do not write the token into the remote URL (it would sit in .git/config).
+        run: |
+          git config user.name "inkubator"
+          git config user.email "inkubator@users.noreply.github.com"
+          git add bin reports
+          if [[ -n "$(git status --porcelain)" ]]; then
+            git commit -m "$(date '+%Y-%m-%d %H:%M') incubator report (actions auto)"
+            git push
+          else
+            echo "no changes"
+          fi
