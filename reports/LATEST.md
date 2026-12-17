@@ -1,6 +1,6 @@
-# Job & Client Leads — 2026-12-16 18:28 WIB
+# Job & Client Leads — 2026-12-17 12:20 WIB
 
-Signals: **1081** · passed filter: **35** · shown: **20** (score ≥4) · **JSON-LD verified: 2**.
+Signals: **1075** · passed filter: **32** · shown: **20** (score ≥4) · **JSON-LD verified: 1**.
 Contents: **job/client posts** — not repos or tools. Score: skill match +3, remote +2, payment amount +2, freelance terms +1.
 
 ## Top leads
@@ -17,14 +17,14 @@ Contents: **job/client posts** — not repos or tools. Score: skill match +3, re
 - **10.** [Grafana Labs: AI Staff Application Security Engineer | Germany | Remote — devops-sysadmin — remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) — score 5, We Work Remotely — ⚠️ verification: Error: JSON-LD JobPosting not found
 - **11.** [VetsEZ: Director of AI Automation (Remote Opportunitiy) — devops-sysadmin — remote](https://weworkremotely.com/remote-jobs/vetsez-director-of-ai-automation-remote-opportunitiy?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) — score 5, We Work Remotely — ⚠️ verification: Error: JSON-LD JobPosting not found
 - **12.** [John Snow Labs: Healthcare Data Scientist (Remote, International) — devops-sysadmin — remote](https://weworkremotely.com/remote-jobs/john-snow-labs-healthcare-data-scientist-remote-international?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) — score 5, We Work Remotely — ⚠️ verification: Error: JSON-LD JobPosting not found
-- **13.** [Senior Internal Wholesaler- Protection & Retirement (Remote) — Protective Life — US Only · other · $55000–$65000 — remote](https://remoteOK.com/remote-jobs/remote-senior-internal-wholesaler-protection-retirement-remote-protective-life-1138863) — score 4, Remote OK — ✅ Protective Life salary 55000–65000/year · posted 2026-12-11 · 85 days left · FULL_TIME
-- **14.** [Senior Security AI Solutions Engineer — The Nielsen Company — US Only · devops · $95150–$158510 — remote](https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844) — score 4, Remote OK — ✅ The Nielsen Company salary 95150–158510/year · posted 2026-12-10 · 84 days left · FULL_TIME
-- **15.** [Technical Support Engineer Contract — CertifyOS — Bengaluru · customer support · jira · saas · sys admin · python · technical · dev · testing · api · exec · ops · medical · recruiter · engineer · digital nomad — remote](https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829) — score 4, Remote OK
-- **16.** [Tech Lead Full-Stack Rails Engineer — Mitre Media — Software Development · api · CSS · docker · elasticsearch · $170k - $200k — remote](https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746) — score 4, Remotive
-- **17.** [Freelance Writer — IAPWE — Writing · REST · $50-$75 /hour — remote](https://remotive.com/remote-jobs/writing/freelance-writer-1185979) — score 4, Remotive
-- **18.** [Full-Stack Developer — Fluence International, Inc. — Software Development · admin · api · AWS · backend · $3.5k–$5k/month — remote](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) — score 4, Remotive
-- **19.** [AECOM: Mechanical Engineer, Data Centers - Remote (U.S.) — full-stack-programming — remote](https://weworkremotely.com/remote-jobs/aecom-mechanical-engineer-data-centers-remote-u-s?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) — score 4, We Work Remotely
-- **20.** [AECOM: Senior Mechanical Engineer, Data Centers - Remote (U.S.) — full-stack-programming — remote](https://weworkremotely.com/remote-jobs/aecom-senior-mechanical-engineer-data-centers-remote-u-s?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) — score 4, We Work Remotely
+- **13.** [Senior Internal Wholesaler- Protection & Retirement (Remote) — Protective Life — US Only · other · $55000–$65000 — remote](https://remoteOK.com/remote-jobs/remote-senior-internal-wholesaler-protection-retirement-remote-protective-life-1138863) — score 4, Remote OK — ✅ Protective Life salary 55000–65000/year · posted 2026-12-11 · 84 days left · FULL_TIME
+- **14.** [Tech Lead Full-Stack Rails Engineer — Mitre Media — Software Development · api · CSS · docker · elasticsearch · $170k - $200k — remote](https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746) — score 4, Remotive
+- **15.** [Freelance Writer — IAPWE — Writing · REST · $50-$75 /hour — remote](https://remotive.com/remote-jobs/writing/freelance-writer-1185979) — score 4, Remotive
+- **16.** [Full-Stack Developer — Fluence International, Inc. — Software Development · admin · api · AWS · backend · $3.5k–$5k/month — remote](https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165) — score 4, Remotive
+- **17.** [AECOM: Mechanical Engineer, Data Centers - Remote (U.S.) — full-stack-programming — remote](https://weworkremotely.com/remote-jobs/aecom-mechanical-engineer-data-centers-remote-u-s?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) — score 4, We Work Remotely — ⚠️ verification: Error: JSON-LD JobPosting not found
+- **18.** [AECOM: Senior Mechanical Engineer, Data Centers - Remote (U.S.) — full-stack-programming — remote](https://weworkremotely.com/remote-jobs/aecom-senior-mechanical-engineer-data-centers-remote-u-s?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) — score 4, We Work Remotely
+- **19.** [GitLab: Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK — full-stack-programming — remote](https://weworkremotely.com/remote-jobs/gitlab-fullstack-engineer-typescript-ai-engineering-duo-client-sdk?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) — score 4, We Work Remotely
+- **20.** [American Society of Anesthesiologists®: Summer Intern - Quality (Health Policy / Economics) - Remote — full-stack-programming — remote](https://weworkremotely.com/remote-jobs/american-society-of-anesthesiologists-summer-intern-quality-health-policy-economics-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) — score 4, We Work Remotely
 
 ## Source status
 
@@ -32,7 +32,7 @@ Contents: **job/client posts** — not repos or tools. Score: skill match +3, re
 - Remotive: OK (12)
 - The Muse: FAILED Error: HTTP 403
 - Arbeitnow: OK (300)
-- We Work Remotely: OK (667)
+- We Work Remotely: OK (661)
 - Hiring @ HN: OK (2)
 - r/forhire [Hiring]: OK (0)
 
