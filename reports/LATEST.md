@@ -1,13 +1,13 @@
-# Job & Client Leads — 2026-12-20 11:27 WIB
+# Job & Client Leads — 2026-12-21 11:53 WIB
 
-Signals: **1006** · passed filter: **33** · shown: **20** (score ≥4) · **JSON-LD verified: 3**.
+Signals: **982** · passed filter: **33** · shown: **20** (score ≥4) · **JSON-LD verified: 3**.
 Contents: **job/client posts** — not repos or tools. Score: skill match +3, remote +2, payment amount +2, freelance terms +1.
 
 ## Top leads
 
-- **1.** [Senior Engineering Manager — Nectar — Palo Alto · exec · design · saas · react · sys admin · technical · customer support · dev · marketing · web dev · cloud · typescript · mobile · senior · ops · stats · sales · medical · recruiter · engineer · digital nomad · $250000–$300000 — remote](https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217) — score 5, Remote OK — ✅ Nectar salary 250000–300000/year · posted 2026-12-18 · 89 days left · FULL_TIME
-- **2.** [Firearms and Ammunition Specialist — Prointegrate — hr · education · technical · customer support · testing · assembly · content writing · ops · $62400–$195000 — remote](https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117) — score 5, Remote OK — ✅ Prointegrate salary 62400–195000/year · posted 2026-12-18 · 88 days left · FULL_TIME
-- **3.** [Head of Marketing & Communications — garden3d — senior · marketing · design · full time · content writing · $140000–$250000 — remote](https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114) — score 5, Remote OK — ✅ garden3d salary 140000–250000/year · posted 2026-12-17 · 88 days left · FULL_TIME
+- **1.** [Senior Engineering Manager — Nectar — Palo Alto · exec · design · saas · react · sys admin · technical · customer support · dev · marketing · web dev · cloud · typescript · mobile · senior · ops · stats · sales · medical · recruiter · engineer · digital nomad · $250000–$300000 — remote](https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217) — score 5, Remote OK — ✅ Nectar salary 250000–300000/year · posted 2026-12-18 · 88 days left · FULL_TIME
+- **2.** [Firearms and Ammunition Specialist — Prointegrate — hr · education · technical · customer support · testing · assembly · content writing · ops · $62400–$195000 — remote](https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117) — score 5, Remote OK — ✅ Prointegrate salary 62400–195000/year · posted 2026-12-18 · 87 days left · FULL_TIME
+- **3.** [Head of Marketing & Communications — garden3d — senior · marketing · design · full time · content writing · $140000–$250000 — remote](https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114) — score 5, Remote OK — ✅ garden3d salary 140000–250000/year · posted 2026-12-17 · 87 days left · FULL_TIME
 - **4.** [Remote Office Assistant — Coalition Technologies  — Marketing · CSS · excel · frontend · git · $35,3k- $52k — remote](https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495) — score 5, Remotive
 - **5.** [US Remote Patient Care Advocate (Customer Service) — VXI Global Solutions — Customer Service · healthcare · insurance · $25k - $35k — remote](https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168) — score 5, Remotive
 - **6.** [Freelance Copywriter — Coalition Technologies  — Writing · accounting · excel · research · data analysis · $20k -$35k — remote](https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306) — score 5, Remotive
@@ -29,10 +29,10 @@ Contents: **job/client posts** — not repos or tools. Score: skill match +3, re
 ## Source status
 
 - Remote OK: OK (99)
-- Remotive: OK (13)
+- Remotive: OK (14)
 - The Muse: FAILED Error: HTTP 403
 - Arbeitnow: OK (300)
-- We Work Remotely: OK (592)
+- We Work Remotely: OK (567)
 - Hiring @ HN: OK (2)
 - r/forhire [Hiring]: OK (0)
 
