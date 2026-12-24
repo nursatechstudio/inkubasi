@@ -1,11 +1,11 @@
-# Job & Client Leads — 2026-12-23 12:31 WIB
+# Job & Client Leads — 2026-12-24 12:35 WIB
 
-Signals: **956** · passed filter: **32** · shown: **20** (score ≥4) · **JSON-LD verified: 1**.
+Signals: **938** · passed filter: **31** · shown: **20** (score ≥4) · **JSON-LD verified: 1**.
 Contents: **job/client posts** — not repos or tools. Score: skill match +3, remote +2, payment amount +2, freelance terms +1.
 
 ## Top leads
 
-- **1.** [Pega Developer  (Remote Opportunity) — Mind Computing — US Only · devops · $125000–$135000 — remote](https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380) — score 5, Remote OK — ✅ Mind Computing salary 125000–135000/year · posted 2026-12-21 · 89 days left · FULL_TIME
+- **1.** [Pega Developer  (Remote Opportunity) — Mind Computing — US Only · devops · $125000–$135000 — remote](https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380) — score 5, Remote OK — ✅ Mind Computing salary 125000–135000/year · posted 2026-12-21 · 88 days left · FULL_TIME
 - **2.** [Remote Office Assistant — Coalition Technologies  — Marketing · CSS · excel · frontend · git · $35,3k- $52k — remote](https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495) — score 5, Remotive
 - **3.** [US Remote Patient Care Advocate (Customer Service) — VXI Global Solutions — Customer Service · healthcare · insurance · $25k - $35k — remote](https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168) — score 5, Remotive
 - **4.** [Freelance Copywriter — Coalition Technologies  — Writing · accounting · excel · research · data analysis · $20k -$35k — remote](https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306) — score 5, Remotive
@@ -29,10 +29,10 @@ Contents: **job/client posts** — not repos or tools. Score: skill match +3, re
 ## Source status
 
 - Remote OK: OK (100)
-- Remotive: OK (13)
+- Remotive: OK (12)
 - The Muse: FAILED Error: HTTP 403
 - Arbeitnow: OK (300)
-- We Work Remotely: OK (541)
+- We Work Remotely: OK (524)
 - Hiring @ HN: OK (2)
 - r/forhire [Hiring]: OK (0)
 
