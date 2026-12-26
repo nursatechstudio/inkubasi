@@ -1,11 +1,11 @@
-# Job & Client Leads — 2026-12-25 12:22 WIB
+# Job & Client Leads — 2026-12-26 12:19 WIB
 
-Signals: **926** · passed filter: **36** · shown: **20** (score ≥4) · **JSON-LD verified: 1**.
+Signals: **907** · passed filter: **37** · shown: **20** (score ≥4) · **JSON-LD verified: 1**.
 Contents: **job/client posts** — not repos or tools. Score: skill match +3, remote +2, payment amount +2, freelance terms +1.
 
 ## Top leads
 
-- **1.** [Pega Developer  (Remote Opportunity) — Mind Computing — US Only · devops · $125000–$135000 — remote](https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380) — score 5, Remote OK — ✅ Mind Computing salary 125000–135000/year · posted 2026-12-21 · 87 days left · FULL_TIME
+- **1.** [Pega Developer  (Remote Opportunity) — Mind Computing — US Only · devops · $125000–$135000 — remote](https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380) — score 5, Remote OK — ✅ Mind Computing salary 125000–135000/year · posted 2026-12-21 · 86 days left · FULL_TIME
 - **2.** [Remote Office Assistant — Coalition Technologies  — Marketing · CSS · excel · frontend · git · $35,3k- $52k — remote](https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495) — score 5, Remotive
 - **3.** [US Remote Patient Care Advocate (Customer Service) — VXI Global Solutions — Customer Service · healthcare · insurance · $25k - $35k — remote](https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168) — score 5, Remotive
 - **4.** [Freelance Copywriter — Coalition Technologies  — Writing · accounting · excel · research · data analysis · $20k -$35k — remote](https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306) — score 5, Remotive
@@ -19,12 +19,12 @@ Contents: **job/client posts** — not repos or tools. Score: skill match +3, re
 - **12.** [Grafana Labs: AI Staff Application Security Engineer | Germany | Remote — devops-sysadmin — remote](https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-germany-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) — score 5, We Work Remotely — ⚠️ verification: Error: JSON-LD JobPosting not found
 - **13.** [VetsEZ: Director of AI Automation (Remote Opportunitiy) — devops-sysadmin — remote](https://weworkremotely.com/remote-jobs/vetsez-director-of-ai-automation-remote-opportunitiy?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) — score 5, We Work Remotely — ⚠️ verification: Error: JSON-LD JobPosting not found
 - **14.** [John Snow Labs: Healthcare Data Scientist (Remote, International) — devops-sysadmin — remote](https://weworkremotely.com/remote-jobs/john-snow-labs-healthcare-data-scientist-remote-international?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) — score 5, We Work Remotely — ⚠️ verification: Error: JSON-LD JobPosting not found
-- **15.** [Security Advisor II, Falcon Complete (Remote) — CrowdStrike — US Only · devops — remote](https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504) — score 4, Remote OK
-- **16.** [Outdoor Data Operations Contractor — AllTrails — US Only · other · $41600–$52000 — remote](https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499) — score 4, Remote OK
-- **17.** [Senior Security Engineer — Think Ahead — US Only · devops · $135000–$165000 — remote](https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489) — score 4, Remote OK
-- **18.** [Information Technology Services Support Specialist — PetVet Care Centers — Memphis · hr · sys admin · infosec · education · technical · customer support · dev · microsoft · exec · content writing · ops · digital nomad · $26–$32 — remote](https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465) — score 4, Remote OK
-- **19.** [Sr. Data Scientist II, Applied AI/ML (Remote) — CrowdStrike — US Only · devops — remote](https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400) — score 4, Remote OK
-- **20.** [Incident and Security Operations Lead — Xsolla — Canada Only · devops · $110000–$130000 — remote](https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389) — score 4, Remote OK
+- **15.** [Subcontractor Manager - Incident Response Services (Remote) — CrowdStrike — US Only · devops — remote](https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525) — score 4, Remote OK
+- **16.** [Security Advisor II, Falcon Complete (Remote) — CrowdStrike — US Only · devops — remote](https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504) — score 4, Remote OK
+- **17.** [Outdoor Data Operations Contractor — AllTrails — US Only · other · $41600–$52000 — remote](https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499) — score 4, Remote OK
+- **18.** [Senior Security Engineer — Think Ahead — US Only · devops · $135000–$165000 — remote](https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489) — score 4, Remote OK
+- **19.** [Information Technology Services Support Specialist — PetVet Care Centers — Memphis · hr · sys admin · infosec · education · technical · customer support · dev · microsoft · exec · content writing · ops · digital nomad · $26–$32 — remote](https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465) — score 4, Remote OK
+- **20.** [Sr. Data Scientist II, Applied AI/ML (Remote) — CrowdStrike — US Only · devops — remote](https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400) — score 4, Remote OK
 
 ## Source status
 
@@ -32,7 +32,7 @@ Contents: **job/client posts** — not repos or tools. Score: skill match +3, re
 - Remotive: OK (12)
 - The Muse: FAILED Error: HTTP 403
 - Arbeitnow: OK (300)
-- We Work Remotely: OK (512)
+- We Work Remotely: OK (493)
 - Hiring @ HN: OK (2)
 - r/forhire [Hiring]: OK (0)
 
